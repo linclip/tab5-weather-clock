@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+
+# 本物の設定ファイル (Wi-Fi パスワードを含むため公開しない。
+# 公開するのは include/config.h.example の見本だけ)
+include/config.h

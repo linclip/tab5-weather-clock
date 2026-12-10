@@ -1,0 +1,21 @@
+#pragma once
+// ============================================================
+// 設定ファイルの見本です。
+// このファイルを config.h という名前でコピーして、
+// 中身を自分の環境に合わせて書き換えてください。
+// ※ 本物の config.h (Wi-Fi パスワード入り) は GitHub 等に
+//    公開しないこと。.gitignore で除外してあります
+// ============================================================
+
+// 自宅 Wi-Fi の名前とパスワード (2.4GHz 帯を使うこと)
+#define WIFI_SSID     "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
+
+// 天気を調べたい場所の緯度・経度 (初期値は東京駅)
+// 例) 大阪駅: 34.7024, 135.4959 / 札幌駅: 43.0686, 141.3508 / 福岡駅: 33.5897, 130.4207
+#define WEATHER_LATITUDE  35.6812
+#define WEATHER_LONGITUDE 139.7671
+#define WEATHER_PLACE_NAME "東京"
+
+// 天気を再取得する間隔 (ミリ秒)  10分 = 600000
+#define WEATHER_REFRESH_MS 600000
