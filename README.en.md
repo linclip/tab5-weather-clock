@@ -38,7 +38,7 @@ On a clean white screen, it shows a large clock together with the weather of two
 
 ### M5Burner
 
-A M5Burner download is planned (in preparation).
+Flash it with M5Burner: search for "Tab5 Weather Clock" in the firmware list.
 
 ### Building from source (PlatformIO)
 

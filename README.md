@@ -40,7 +40,7 @@ M5Stack Tab5 用の、2地点表示ができる天気時計です。
 
 ### M5Burner を使う場合
 
-M5Burner からダウンロードして書き込めるようにする予定です（準備中）。
+M5Burner で「Tab5 Weather Clock」と検索して書き込めます。
 
 ### ソースからビルドする場合（PlatformIO）
 
